@@ -35,6 +35,16 @@ I build and break systems so they fail safely. My work sits where offense meets 
 **Platform:** Kubernetes · Argo CD · HashiCorp Vault · Docker · GitHub Actions  
 **Code:** Python · JavaScript and Node.js · Java · SQL
 
+### GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fredevsec&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_rank=true&custom_title=Frederico%20Monteiro%27s%20GitHub%20Stats" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fredevsec&layout=compact&theme=radical&langs_count=6" alt="Most used languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fredevsec&theme=radical" alt="GitHub streak">
+</p>
+
 ### Principles
 
 - Evidence before conclusions. Every finding comes with a reproducible proof.
