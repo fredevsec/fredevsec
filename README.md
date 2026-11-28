@@ -8,6 +8,10 @@
   <img src="https://img.shields.io/badge/Research-Reverse%20Engineering-b91c1c?style=flat-square" alt="Research">
 </p>
 
+<p align="center">
+  <a href="https://github.com/fredbh"><img src="https://img.shields.io/badge/Old%20profile-fredbh-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Old profile: fredbh"></a>
+</p>
+
 ---
 
 ### About
