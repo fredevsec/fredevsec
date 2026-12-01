@@ -3,6 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AppSec-OWASP%20ASVS-0f766e?style=flat-square" alt="AppSec">
+  <img src="https://img.shields.io/badge/Red%20Team-Offensive%20Security-b91c1c?style=flat-square" alt="Red Team">
   <img src="https://img.shields.io/badge/Blue%20Team-SOC-1e40af?style=flat-square" alt="Blue Team">
   <img src="https://img.shields.io/badge/DevSecOps-CI%2FCD%20%C2%B7%20Kubernetes-6d28d9?style=flat-square" alt="DevSecOps">
   <img src="https://img.shields.io/badge/Research-Reverse%20Engineering-b91c1c?style=flat-square" alt="Research">
