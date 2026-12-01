@@ -20,9 +20,9 @@
 I build and break systems so they fail safely. My work sits where offense meets defense: finding vulnerabilities in applications and devices, then turning what I learn into detections, automated response and secure delivery pipelines.
 
 - **Application security:** threat modeling, code review, OWASP ASVS based assessments, authentication and authorization flaws
+- **Red Team:** adversary emulation, offensive testing of applications and infrastructure
 - **Blue Team:** detection engineering, SOC automation, WAF and edge rules, incident response playbooks
 - **DevSecOps:** secure CI/CD, supply chain hygiene, secrets management, Kubernetes and GitOps hardening
-- **Red Team:** adversary emulation, offensive testing of applications and infrastructure
 - **Research:** vulnerability research and reverse engineering (Android, iOS)
 
 ### Featured work
