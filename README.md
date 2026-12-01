@@ -1,5 +1,5 @@
 <h1 align="center">Frederico Monteiro</h1>
-<p align="center"><b>Security Engineer</b> · Application Security · Blue Team · DevSecOps</p>
+<p align="center"><b>Security Engineer</b> · Application Security · Red Team · Blue Team · DevSecOps</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AppSec-OWASP%20ASVS-0f766e?style=flat-square" alt="AppSec">
@@ -21,7 +21,8 @@ I build and break systems so they fail safely. My work sits where offense meets 
 - **Application security:** threat modeling, code review, OWASP ASVS based assessments, authentication and authorization flaws
 - **Blue Team:** detection engineering, SOC automation, WAF and edge rules, incident response playbooks
 - **DevSecOps:** secure CI/CD, supply chain hygiene, secrets management, Kubernetes and GitOps hardening
-- **Research:** vulnerability research and reverse engineering (Android, Java, native binaries)
+- **Red Team:** adversary emulation, offensive testing of applications and infrastructure
+- **Research:** vulnerability research and reverse engineering (Android, iOS)
 
 ### Featured work
 
